@@ -12,12 +12,12 @@ CRLF = "\r\n"
 LANGS = {"en": "", "ja": "ja/", "ru": "ru/"}
 SLUGS = ["index", "books", "concept", "contact", "experience"]
 PAGES_EXTRA = ["language-tools"]  # category pages
-# "New" strip on the home page: date of the day the Russian tools went public (edit on go-public day)
-NEW_STRIP_DATE = (2026, 10, 24)
+# "New" strip on the home page: date of the latest public release of the Russian tools (edit on release day)
+NEW_STRIP_DATE = (2026, 12, 4)
 NEW_STRIP_LABEL = {
-    "ja": "%d年%d月%d日に追加",
-    "en": "Added %d %s %d",
-    "ru": "Добавлено: %02d.%02d.%d",
+    "ja": "%d年%d月%d日更新：ロシア語語形変化ドリルで、解答後に動詞の体（不完了体・完了体）と、移動の動詞の定動詞・不定動詞が表示されるようになりました。",
+    "en": "Updated %d %s %d: the Russian Word-Form Drill now shows verb aspect (imperfective / perfective) and motion-verb pairs (definite / indefinite) after each answer.",
+    "ru": "Обновлено %02d.%02d.%d: тренировка словоформ теперь показывает после ответа вид глагола и пары глаголов движения.",
 }
 MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
